@@ -112,3 +112,10 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Archivos grandes de Vuforia - no subir a GitHub (excede 100 MB)
+Packages/com.ptc.vuforia.engine-11.4.4.tgz
+Packages/*.tgz
+
+# Carpeta de compilados locales
+compilado/
